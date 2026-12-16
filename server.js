@@ -180,6 +180,9 @@ app.get("*", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
-app.listen(PORT, () => {
-  console.log(`Ali Web Designer chal raha hai: http://localhost:${PORT}`);
-});
+module.exports = app;
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Ali Web Designer chal raha hai: http://localhost:${PORT}`);
+  });
+}

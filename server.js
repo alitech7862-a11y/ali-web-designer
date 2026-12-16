@@ -7,21 +7,16 @@ const crypto = require("crypto");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const DB_FILE = path.join(__dirname, "data.json");
-const UPLOAD_DIR = path.join(__dirname, "public", "uploads");
+const DB_FILE=process.env.VERCEL?"/tmp/data.json":path.join(__dirname,"data.json");
+const UPLOAD_DIR=process.env.VERCEL?"/tmp/uploads":path.join(__dirname,"public","uploads");
+try{fs.mkdirSync(UPLOAD_DIR,{recursive:true});}catch(e){}
 
 app.use(express.json({ limit: "20mb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
 // ---------- Database (simple JSON file) ----------
-function loadDb() {
-  return JSON.parse(fs.readFileSync(DB_FILE, "utf8"));
-}
-function saveDb(db) {
-  const tmp = DB_FILE + ".tmp";
-  fs.writeFileSync(tmp, JSON.stringify(db, null, 2));
-  fs.renameSync(tmp, DB_FILE);
-}
+function loadDb(){const SEED_FILE=path.join(__dirname,"data.json");if(!fs.existsSync(DB_FILE)&&SEED_FILE!==DB_FILE&&fs.existsSync(SEED_FILE)){try{fs.copyFileSync(SEED_FILE,DB_FILE);}catch(e){}}return JSON.parse(fs.readFileSync(DB_FILE,"utf8"));}
+function saveDb(db){try{const tmp=DB_FILE+".tmp";fs.writeFileSync(tmp,JSON.stringify(db,null,2));fs.renameSync(tmp,DB_FILE);}catch(e){console.error(e);}}
 let db = loadDb();
 db.orders = db.orders || [];
 db.sessions = db.sessions || [];

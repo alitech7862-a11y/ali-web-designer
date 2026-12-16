@@ -1,0 +1,15 @@
+{
+  "name": "ali-web-designer",
+  "version": "1.0.0",
+  "description": "Ali Web Designer \u2014 website order site with server + admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

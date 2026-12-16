@@ -1,0 +1,110 @@
+{
+  "settings": {
+    "studioName": "Ali Web Designer",
+    "whatsappNumber": "03106189755",
+    "heroKicker": "Black & Gold Premium Design",
+    "heroTitle": "Apni Premium Website Banwao, Order Yahan Karo",
+    "heroSubtitle": "Jo website pasand aaye, us ke neeche Order Place Karo dabao. Bas naam aur number likho, kaam ho gaya!",
+    "typesHeading": "Website Pasand Karo",
+    "footerText": "Premium websites, golden design ke saath.",
+    "heroImageUrl": ""
+  },
+  "types": [
+    {
+      "id": 1,
+      "name": "Landing Page",
+      "priceText": "Rs. 3,999 se shuru",
+      "includes": "Ek hi page, ek product ya offer ke liye\nWhatsApp order button\nMobile friendly golden design",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Simple One-Page Website",
+      "priceText": "Rs. 4,999 se shuru",
+      "includes": "Ek page par poori maloomat\nContact aur WhatsApp button\nPhotos aur services section",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Portfolio Website",
+      "priceText": "Rs. 6,999 se shuru",
+      "includes": "Apna kaam aur photos dikhao\nAbout aur contact section\nFreelancers aur artists ke liye best",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Blog / News Website",
+      "priceText": "Rs. 9,999 se shuru",
+      "includes": "Articles aur khabrein post karo\nCategories aur search\nMobile par tez loading",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "Restaurant Website",
+      "priceText": "Rs. 12,999 se shuru",
+      "includes": "Menu aur prices\nTable booking form\nWhatsApp par order button",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Business / Company Website",
+      "priceText": "Rs. 14,999 se shuru",
+      "includes": "5 se 8 pages (Home, About, Services, Contact)\nCompany ki premium pehchan\nGoogle Map aur contact form",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "School / Institute Website",
+      "priceText": "Rs. 19,999 se shuru",
+      "includes": "Courses aur fees ki maloomat\nOnline admission form\nResults aur notices section",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "Booking Website",
+      "priceText": "Rs. 24,999 se shuru",
+      "includes": "Appointment / booking form\nDate aur time choose karna\nSalon, clinic, hotel ke liye",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "name": "Shop / E-commerce Store",
+      "priceText": "Rs. 29,999 se shuru",
+      "includes": "Products, prices aur photos\nCart aur online order system\nCustomer order WhatsApp par bhi",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 10,
+      "name": "Server Wali Website (Admin Login)",
+      "priceText": "Rs. 39,999 se shuru",
+      "includes": "Admin login panel ke saath\nOrders aur database server par save\nPrices aur data khud badlo — bilkul is website jaisi",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    }
+  ],
+  "orders": [],
+  "admin": {
+    "salt": null,
+    "hash": null
+  },
+  "sessions": []
+}

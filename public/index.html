@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali Web Designer — Premium Website Banwao</title>
+<meta name="description" content="Shop, restaurant, school ya business — premium golden website banwao. Order Place Karo, bas naam aur WhatsApp number likho.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#c9a227;--gold2:#f1d98a;--bg:#0a0a0a;--card:#141310;--line:#2b2517;--txt:#f5efe0;--mut:#b8ad92}
+body{background:radial-gradient(900px 500px at 50% -100px,#241c08,var(--bg));color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+.gold{background:linear-gradient(100deg,#9a7b1c,var(--gold2) 45%,var(--gold) 70%,#ffe9a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{text-align:center;padding:64px 18px 34px}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:var(--gold2)}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:14px auto;max-width:760px}
+.hero p{color:var(--mut);max-width:560px;margin:0 auto;font-size:16px}
+.hero img{max-width:100%;border:1px solid var(--line);border-radius:14px;margin-top:26px}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}
+h2.sec{text-align:center;font-size:clamp(24px,4vw,34px);margin:10px 0 6px}
+.sub{text-align:center;color:var(--mut);font-size:14px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.card .body{padding:16px 18px 18px}
+.card h3{font-size:18px;font-weight:600}
+.price{font-size:21px;font-weight:700;margin:4px 0 8px}
+.inc{color:var(--mut);font-size:13.5px;white-space:pre-line;margin-bottom:14px}
+.btn{display:block;width:100%;text-align:center;border:0;cursor:pointer;padding:12px;border-radius:10px;font-size:15px;font-weight:700;color:#1a1405;background:linear-gradient(100deg,#a8842a,var(--gold2),var(--gold));text-decoration:none}
+.btn:active{transform:scale(.99)}
+.btn.wa{background:#1faa55;color:#fff}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--line);font-weight:600}
+</style>
+<style>
+/* Animated live-preview (video jaisa) */
+.prev{position:relative;height:190px;overflow:hidden;background:#0e0d0a;border-bottom:1px solid var(--line)}
+.prev video,.prev img.cover{width:100%;height:100%;object-fit:cover;display:block}
+.browser{position:absolute;inset:14px 16px;background:#171510;border:1px solid #3a2f16;border-radius:10px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.bbar{display:flex;gap:5px;align-items:center;padding:7px 10px;background:#100e09;border-bottom:1px solid #2b2517;font-size:10px;color:var(--mut)}
+.dot{width:7px;height:7px;border-radius:50%;background:#4a3d1c}
+.url{margin-left:6px;background:#1d1a12;border-radius:6px;padding:2px 10px;letter-spacing:.04em}
+.bbody{padding:12px 14px;animation:scrollUp 7s ease-in-out infinite alternate}
+@keyframes scrollUp{from{transform:translateY(0)}to{transform:translateY(-46px)}}
+.bnav{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:.06em;margin-bottom:10px}
+.bnav span:last-child{color:var(--mut);font-weight:400;letter-spacing:.14em;font-size:9px}
+.bhero{font-family:Georgia,serif;font-size:19px;line-height:1.25;margin-bottom:6px}
+.bline{height:6px;border-radius:3px;background:#2e2818;margin:6px 0}
+.bbtn{display:inline-block;margin-top:8px;font-size:10px;font-weight:700;color:#1a1405;background:linear-gradient(100deg,#a8842a,var(--gold2));padding:5px 12px;border-radius:6px;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}
+.tile{border:1px solid #2b2517;border-radius:8px;padding:8px 6px;text-align:center;font-size:15px;background:#131109}
+.tile small{display:block;font-size:9px;color:var(--gold2);margin-top:3px;font-weight:700}
+.row{display:flex;justify-content:space-between;font-size:11.5px;padding:5px 2px;border-bottom:1px dashed #2b2517}
+.row b{color:var(--gold2)}
+.play{position:absolute;right:10px;bottom:10px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:10px}
+footer{text-align:center;padding:38px 18px 46px;color:var(--mut);font-size:13.5px}
+footer .brand{font-family:Georgia,serif;font-size:19px;cursor:pointer;user-select:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.modal.open{display:flex}
+.sheet{background:#15130e;border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:480px;padding:22px 20px 28px;max-height:92vh;overflow:auto}
+@media(min-width:640px){.modal{align-items:center}.sheet{border-radius:18px}}
+.sheet h3{font-size:20px;margin-bottom:4px}
+.sheet .mut{color:var(--mut);font-size:13.5px;margin-bottom:14px}
+label{display:block;font-size:13px;color:var(--gold2);margin:12px 0 5px;font-weight:600}
+input,textarea,select{width:100%;background:#0e0d0a;border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:12px;font-size:16px;font-family:inherit}
+input:focus,textarea:focus{outline:1px solid var(--gold)}
+.msg{font-size:14px;margin-top:12px;min-height:20px}
+.ok{color:#5fd68a}.err{color:#ff8a7a}
+.x{float:right;background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="site">
+  <header class="hero wrap">
+    <div class="kicker" id="kicker"></div>
+    <h1 id="heroTitle"></h1>
+    <p id="heroSub"></p>
+    <div class="rule"></div>
+    <img id="heroImg" alt="" style="display:none">
+  </header>
+  <main class="wrap">
+    <h2 class="sec" id="typesHeading"></h2>
+    <p class="sub">Jo pasand aaye, us ke neeche wala button dabao 👇</p>
+    <div class="grid" id="grid"></div>
+  </main>
+  <footer>
+    <div class="brand gold" id="brand" title="">Ali Web Designer</div>
+    <p id="footerText" style="margin-top:6px"></p>
+  </footer>
+</div>
+<!-- Order form -->
+<div class="modal" id="orderModal"><div class="sheet">
+  <button class="x" onclick="closeModal('orderModal')">×</button>
+  <h3 id="orderTitle">Order Place Karo</h3>
+  <p class="mut" id="orderPrice"></p>
+  <label>Apna Naam Likho</label>
+  <input id="oName" placeholder="Maslan: Ahmed" autocomplete="name">
+  <label>Apna WhatsApp Number Likho</label>
+  <input id="oWa" placeholder="Maslan: 03xx-xxxxxxx" inputmode="tel" autocomplete="tel">
+  <label>Kuch Aur Batana Hai? (chaaho to)</label>
+  <textarea id="oDetails" rows="2" placeholder="Maslan: Meri kapron ki dukaan hai"></textarea>
+  <div style="height:16px"></div>
+  <button class="btn" id="orderBtn" onclick="placeOrder()">✅ Order Place Karo</button>
+  <div class="msg" id="orderMsg"></div>
+  <div id="waBox" style="display:none;margin-top:6px">
+    <a class="btn wa" id="waLink" target="_blank" rel="noopener">💬 WhatsApp Par Bhi Bhej Do</a>
+  </div>
+</div></div>
+
+<!-- Admin login (footer ke naam par tap karne se khulta hai) -->
+<div class="modal" id="loginModal"><div class="sheet">
+  <button class="x" onclick="closeModal('loginModal')">×</button>
+  <h3>Login</h3>
+  <p class="mut" id="loginHint">Apna password likho.</p>
+  <label>Password</label>
+  <input id="loginPass" type="password" placeholder="Password likho">
+  <div style="height:16px"></div>
+  <button class="btn" onclick="doLogin()">Login Karo</button>
+  <div class="msg" id="loginMsg"></div>
+</div></div>
+
+<div id="admin" style="display:none"></div>
+
+<script>
+let SITE=null, selectedType=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function waIntl(n){let d=String(n||"").replace(/\D/g,"");if(d.startsWith("0"))d="92"+d.slice(1);return d}
+function closeModal(id){$(id).classList.remove("open")}
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("open")}));
+
+// Har type ke liye animated preview (video jaisa chalta hua)
+function preview(t){
+  if(t.videoUrl)return `<div class="prev"><video src="${esc(t.videoUrl)}" autoplay muted loop playsinline></video></div>`;
+  if(t.imageUrl)return `<div class="prev"><img class="cover" src="${esc(t.imageUrl)}" alt="${esc(t.name)}"></div>`;
+  const n=t.name.toLowerCase();let title="✨ MY WEBSITE",url="mywebsite.pk",hero="Premium Website,<br><span class='gold'>Golden Look</span>",inner="";
+  const tiles=items=>`<div class="tiles">${items.map(i=>`<div class="tile">${i[0]}<small>${i[1]}</small></div>`).join("")}</div>`;
+  const rows=items=>items.map(i=>`<div class="row"><span>${i[0]}</span><b>${i[1]}</b></div>`).join("");
+  if(n.includes("shop")||n.includes("e-commerce")){title="🛍️ ONLINE SHOP";url="dukaan.pk";hero="Har Cheez,<br><span class='gold'>Ghar Baithe</span>";
+    inner=tiles([["👟","Rs. 4,999"],["⌚","Rs. 7,499"],["🎧","Rs. 3,299"],["👜","Rs. 5,999"],["👕","Rs. 1,999"],["🕶️","Rs. 2,499"]]);}
+  else if(n.includes("restaurant")){title="🍽️ TASTY RESTAURANT";url="restaurant.pk";hero="Mazedaar Khana,<br><span class='gold'>Garam Garam</span>";
+    inner=rows([["🍔 Zinger Burger","Rs. 549"],["🍕 Chicken Pizza","Rs. 1,299"],["🍗 BBQ Platter","Rs. 1,899"],["🍟 Loaded Fries","Rs. 449"]]);}
+  else if(n.includes("school")||n.includes("institute")){title="🎓 ACADEMY";url="academy.pk";hero="Admission<br><span class='gold'>Open Hai!</span>";
+    inner=rows([["📐 Maths — Class 11","Rs. 2,000/mo"],["🧪 Chemistry","Rs. 2,500/mo"],["📖 English","Rs. 1,500/mo"],["💻 Computer","Rs. 3,000/mo"]]);}
+  else if(n.includes("booking")){title="📅 BOOKING";url="booking.pk";hero="Apna Time<br><span class='gold'>Book Karo</span>";
+    inner=tiles([["🕙","10:00 AM"],["🕛","12:00 PM"],["🕑","2:00 PM"],["🕓","4:00 PM"],["🕕","6:00 PM"],["🕗","8:00 PM"]]);}
+  else if(n.includes("portfolio")){title="🎨 PORTFOLIO";url="portfolio.pk";hero="Mera Kaam,<br><span class='gold'>Meri Pehchan</span>";
+    inner=tiles([["📸","Photos"],["🎬","Videos"],["🎨","Design"],["✏️","Logo"],["🌐","Web"],["⭐","Reviews"]]);}
+  else if(n.includes("blog")||n.includes("news")){title="📰 BLOG / NEWS";url="news.pk";hero="Aaj Ki<br><span class='gold'>Taaza Khabar</span>";
+    inner=rows([["🔥 Sab se bari khabar","Aaj"],["⚽ Cricket update","Live"],["💰 Business news","Nayi"],["🌦️ Mausam","Kal"]]);}
+  else if(n.includes("server")||n.includes("admin")){title="🔐 ADMIN PANEL";url="admin.pk";hero="Orders Aur Prices,<br><span class='gold'>Sab Mere Haath Mein</span>";
+    inner=tiles([["📦","Orders"],["💰","Prices"],["🖼️","Pictures"],["⚙️","Settings"],["💬","WhatsApp"],["📊","Report"]]);}
+  else if(n.includes("business")||n.includes("company")){title="🏢 COMPANY";url="company.pk";hero="Hamari Company,<br><span class='gold'>Aap Ka Bharosa</span>";
+    inner=tiles([["🏠","Home"],["ℹ️","About"],["🛠️","Services"],["📞","Contact"],["📍","Map"],["⭐","Reviews"]]);}
+  else{title="🌐 ONE PAGE";url="mypage.pk";hero="Sirf <span class='gold'>Ek Page</span>,<br>Poori Maloomat";
+    inner=tiles([["📸","Photos"],["📞","Call"],["💬","WhatsApp"],["📍","Address"],["⭐","Reviews"],["🕙","Timing"]]);}
+  return `<div class="prev"><div class="browser">
+    <div class="bbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">🔒 ${url}</span></div>
+    <div class="bbody"><div class="bnav"><span>${title}</span><span>HOME · ABOUT · CONTACT</span></div>
+    <div class="bhero">${hero}</div><div class="bline" style="width:72%"></div><div class="bline" style="width:52%"></div>
+    <span class="bbtn">Order Karo →</span>${inner}</div></div><div class="play">▶</div></div>`;
+}
+
+async function loadSite(){
+  SITE=await (await fetch("/api/site")).json();
+  const s=SITE.settings;
+  document.title=s.studioName+" — Premium Website Banwao";
+  $("kicker").textContent=s.heroKicker;
+  $("heroTitle").innerHTML=esc(s.heroTitle).replace(/(Premium Website|Golden|Website)/,"<span class='gold'>$1</span>");
+  $("heroSub").textContent=s.heroSubtitle;
+  $("typesHeading").textContent=s.typesHeading;
+  $("brand").textContent=s.studioName;
+  $("footerText").textContent=s.footerText;
+  if(s.heroImageUrl){$("heroImg").src=s.heroImageUrl;$("heroImg").style.display="block"}
+  $("grid").innerHTML=SITE.types.map((t,i)=>`<article class="card">${preview(t)}
+    <div class="body"><h3>${esc(t.name)}</h3><div class="price gold">${esc(t.priceText)}</div>
+    <div class="inc">${esc(t.includes)}</div>
+    <button class="btn" onclick="openOrder(${i})">Order Place Karo</button></div></article>`).join("");
+}
+function openOrder(i){
+  selectedType=SITE.types[i];
+  $("orderTitle").textContent=selectedType.name;
+  $("orderPrice").textContent=selectedType.priceText+" — bas naam aur number likho, hum khud rabta karenge.";
+  $("orderMsg").textContent="";$("waBox").style.display="none";
+  $("orderModal").classList.add("open");
+  setTimeout(()=>$("oName").focus(),150);
+}
+async function placeOrder(){
+  const name=$("oName").value.trim(),wa=$("oWa").value.trim(),det=$("oDetails").value.trim();
+  const msg=$("orderMsg");
+  if(!name||wa.replace(/\D/g,"").length<10){msg.className="msg err";msg.textContent="Naam aur sahi WhatsApp number likho.";return}
+  $("orderBtn").disabled=true;msg.className="msg";msg.textContent="Order bhej rahe hain…";
+  try{
+    const r=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({name,whatsapp:wa,typeName:selectedType.name,details:det})});
+    const d=await r.json();
+    if(!r.ok)throw new Error(d.error||"Masla ho gaya");
+    msg.className="msg ok";
+    msg.textContent=`✅ Order mil gaya! Order ID: ${d.order.code}. Hum jald WhatsApp par rabta karenge.`;
+    const text=`Assalam-o-Alaikum! Maine ${SITE.settings.studioName} par website order kiya hai.\n\nOrder ID: ${d.order.code}\nNaam: ${name}\nWebsite: ${selectedType.name} (${selectedType.priceText})\nMera WhatsApp: ${wa}${det?"\nDetails: "+det:""}`;
+    $("waLink").href=`https://wa.me/${waIntl(SITE.settings.whatsappNumber)}?text=${encodeURIComponent(text)}`;
+    $("waBox").style.display="block";
+  }catch(e){msg.className="msg err";msg.textContent=e.message}
+  $("orderBtn").disabled=false;
+}
+// Hidden admin login — sirf footer wale naam par tap karne se
+$("brand").addEventListener("click",async()=>{
+  const r=await fetch("/api/admin/data");
+  if(r.ok){showAdmin(await r.json());return}
+  $("loginHint").textContent=SITE&&!SITE.passwordSet
+    ?"Pehli dafa hai — jo password likhoge, wahi tumhara admin password ban jayega. Yaad rakhna!"
+    :"Apna password likho.";
+  $("loginMsg").textContent="";
+  $("loginModal").classList.add("open");
+});
+async function doLogin(){
+  const r=await fetch("/api/admin/login",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({password:$("loginPass").value})});
+  const d=await r.json();
+  if(!r.ok){$("loginMsg").className="msg err";$("loginMsg").textContent=d.error;return}
+  closeModal("loginModal");
+  showAdmin(await (await fetch("/api/admin/data")).json());
+}
+
+// ---------- Admin panel ----------
+let ADMIN=null;
+function showAdmin(data){
+  ADMIN=data;
+  $("site").style.display="none";$("admin").style.display="block";
+  window.scrollTo(0,0);
+  const s=data.settings;
+  const statusName={new:"🆕 Naya",in_progress:"🛠️ Ban Raha Hai",delivered:"✅ Mil Gaya"};
+  $("admin").innerHTML=`
+  <style>
+    .abar{position:sticky;top:0;z-index:40;background:rgba(10,10,10,.96);border-bottom:1px solid var(--line);
+      display:flex;align-items:center;gap:10px;padding:10px 16px}
+    .abar b{font-family:Georgia,serif;font-size:16px;flex:1}
+    .savebtn{border:0;cursor:pointer;padding:8px 18px;border-radius:8px;font-size:14px;font-weight:700;
+      color:#1a1405;background:linear-gradient(100deg,#a8842a,var(--gold2),var(--gold))}
+    .smallbtn{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:8px;
+      padding:7px 12px;cursor:pointer;font-size:13px}
+    .abox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0}
+    .abox h3{font-size:18px;margin-bottom:4px}.abox .mut{color:var(--mut);font-size:13px}
+    .order{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:#100e09}
+    .order select{width:auto;padding:8px;font-size:14px}
+    .orow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+    .orow a{color:#5fd68a;font-size:14px;font-weight:600;text-decoration:none}
+    .del{color:#ff8a7a;background:none;border:0;cursor:pointer;font-size:13px}
+    .typebox{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:14px;background:#100e09}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.two{grid-template-columns:1fr}}
+    input[type=file]{padding:9px;font-size:13px}
+  </style>
+  <div class="abar"><b class="gold">Admin Panel</b>
+    <span id="saveMsg" style="font-size:13px"></span>
+    <button class="savebtn" onclick="saveAll()">💾 Save Karo</button>
+    <button class="smallbtn" onclick="exitAdmin()">Website Dekho</button>
+    <button class="smallbtn" onclick="doLogout()">Logout</button></div>
+  <div class="wrap">
+    <p style="color:var(--mut);font-size:13.5px;margin-top:16px">Jo bhi badlo — WhatsApp number, price, picture, kuch bhi — upar aa kar <b style="color:var(--gold2)">Save Karo</b> daba do. Sab save ho jayega.</p>
+    <section class="abox"><h3>📦 Orders (${data.orders.length})</h3>
+      ${data.orders.length===0?'<p class="mut" style="margin-top:8px">Abhi koi order nahi aaya.</p>':""}
+      ${data.orders.map(o=>`<div class="order">
+        <b>${esc(o.name)}</b> · ${esc(o.typeName)} <span class="gold">${esc(o.priceText)}</span><br>
+        <span style="color:var(--mut);font-size:13px">${esc(o.code)} · ${new Date(o.createdAt).toLocaleString()} · ${esc(o.whatsapp)}${o.details?"<br>"+esc(o.details):""}</span>
+        <div class="orow">
+          <select onchange="setStatus(${o.id},this.value)">
+            ${Object.entries(statusName).map(([k,v])=>`<option value="${k}" ${o.status===k?"selected":""}>${v}</option>`).join("")}
+          </select>
+          <a target="_blank" rel="noopener" href="https://wa.me/${waIntl(o.whatsapp)}?text=${encodeURIComponent("Assalam-o-Alaikum "+o.name+"! Aap ke website order ("+o.code+") ke baare mein baat karni thi.")}">💬 Customer ko WhatsApp Karo</a>
+          <button class="del" onclick="delOrder(${o.id})">Delete</button>
+        </div></div>`).join("")}
+    </section>
+    <section class="abox"><h3>⚙️ Website Ki Settings</h3>
+      <p class="mut">Yahan se WhatsApp number aur website ki likhai badlo.</p>
+      <label>Tumhara WhatsApp Number (orders yahan aayenge)</label>
+      <input id="aWa" value="${esc(s.whatsappNumber)}" placeholder="Maslan: 03xx-xxxxxxx">
+      <div class="two"><div><label>Website Ka Naam</label><input id="aName" value="${esc(s.studioName)}"></div>
+      <div><label>Upar Wali Chhoti Line</label><input id="aKicker" value="${esc(s.heroKicker)}"></div></div>
+      <label>Bari Heading</label><input id="aTitle" value="${esc(s.heroTitle)}">
+      <label>Heading Ke Neeche Wali Line</label><textarea id="aSub" rows="2">${esc(s.heroSubtitle)}</textarea>
+      <div class="two"><div><label>Types Wali Heading</label><input id="aTypesH" value="${esc(s.typesHeading)}"></div>
+      <div><label>Neeche Footer Wali Line</label><input id="aFooter" value="${esc(s.footerText)}"></div></div>
+      <label>Upar Bari Picture (chaaho to) — link ya upload</label>
+      <input id="aHeroImg" value="${esc(s.heroImageUrl)}" placeholder="Picture ka link (khaali chhoro to koi picture nahi)">
+      <input type="file" accept="image/*" onchange="uploadFile(this,'aHeroImg')">
+    </section>
+    <section class="abox"><h3>🌐 Website Types &amp; Prices</h3>
+      <p class="mut">Har type ka naam, price, picture/video yahan se badlo. Phir upar Save Karo dabao.</p>
+      <div id="typeList"></div>
+      <div style="height:14px"></div>
+      <button class="btn ghost" onclick="addType()">➕ Nayi Website Type Lagao</button>
+    </section>
+    <div style="height:40px"></div>
+  </div>`;
+  renderTypes();
+}
+function renderTypes(){
+  $("typeList").innerHTML=ADMIN.types.map((t,i)=>`<div class="typebox">
+    <div class="two"><div><label>Website Ka Naam</label><input id="tName${i}" value="${esc(t.name)}"></div>
+    <div><label>Price</label><input id="tPrice${i}" value="${esc(t.priceText)}" placeholder="Maslan: Rs. 9,999 se shuru"></div></div>
+    <label>Is Mein Kya Kya Hai (har line alag)</label>
+    <textarea id="tInc${i}" rows="3">${esc(t.includes)}</textarea>
+    <div class="two"><div><label>Picture Ka Link</label><input id="tImg${i}" value="${esc(t.imageUrl)}" placeholder="Khaali = animated preview">
+      <input type="file" accept="image/*" onchange="uploadFile(this,'tImg${i}')"></div>
+    <div><label>Video Ka Link (mp4)</label><input id="tVid${i}" value="${esc(t.videoUrl)}" placeholder="Khaali = animated preview">
+      <input type="file" accept="video/mp4,video/webm" onchange="uploadFile(this,'tVid${i}')"></div></div>
+    <div class="orow"><label style="margin:0"><input type="checkbox" id="tActive${i}" ${t.isActive!==false?"checked":""} style="width:auto"> Website par dikhao</label>
+    <button class="del" onclick="removeType(${i})">Ye Type Delete Karo</button></div>
+  </div>`).join("");
+}
+function collectTypes(){
+  return ADMIN.types.map((t,i)=>({id:t.id,name:$("tName"+i).value,priceText:$("tPrice"+i).value,
+    includes:$("tInc"+i).value,imageUrl:$("tImg"+i).value,videoUrl:$("tVid"+i).value,
+    isActive:$("tActive"+i).checked}));
+}
+function addType(){ADMIN.types=collectTypes();ADMIN.types.push({id:Date.now(),name:"Nayi Website",priceText:"Rs. 9,999 se shuru",includes:"",imageUrl:"",videoUrl:"",isActive:true});renderTypes()}
+function removeType(i){if(!confirm("Ye website type delete kar dein?"))return;ADMIN.types=collectTypes();ADMIN.types.splice(i,1);renderTypes()}
+
+async function saveAll(){
+  const m=$("saveMsg");m.style.color="var(--mut)";m.textContent="Save ho raha hai…";
+  const body={settings:{whatsappNumber:$("aWa").value,studioName:$("aName").value,
+    heroKicker:$("aKicker").value,heroTitle:$("aTitle").value,heroSubtitle:$("aSub").value,
+    typesHeading:$("aTypesH").value,footerText:$("aFooter").value,heroImageUrl:$("aHeroImg").value},
+    types:collectTypes()};
+  const r=await fetch("/api/admin/site",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+  if(r.ok){m.style.color="#5fd68a";m.textContent="✅ Save Ho Gaya";ADMIN.types=body.types;ADMIN.settings=body.settings}
+  else{m.style.color="#ff8a7a";m.textContent="Save nahi hua, dobara try karo"}
+  setTimeout(()=>m.textContent="",4000);
+}
+function uploadFile(input,targetId){
+  const f=input.files[0];if(!f)return;
+  if(f.size>15*1024*1024){alert("File bohat bari hai. 15 MB se chhoti file lagao.");return}
+  const rd=new FileReader();
+  rd.onload=async()=>{
+    const r=await fetch("/api/admin/upload",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({fileName:f.name,dataUrl:rd.result})});
+    const d=await r.json();
+    if(r.ok){$(targetId).value=d.url;alert("File lag gayi ✅ Ab upar Save Karo daba do.")}
+    else alert(d.error||"Upload nahi hua");
+  };
+  rd.readAsDataURL(f);
+}
+async function setStatus(id,status){
+  await fetch("/api/admin/orders/"+id,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({status})});
+}
+async function delOrder(id){
+  if(!confirm("Ye order delete kar dein?"))return;
+  await fetch("/api/admin/orders/"+id,{method:"DELETE"});
+  showAdmin(await (await fetch("/api/admin/data")).json());
+}
+async function exitAdmin(){$("admin").style.display="none";$("site").style.display="block";await loadSite();window.scrollTo(0,0)}
+async function doLogout(){await fetch("/api/admin/logout",{method:"POST"});exitAdmin()}
+loadSite();
+</script>
+</body>
+</html>

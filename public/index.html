@@ -130,9 +130,60 @@ input:focus,textarea:focus{outline:1px solid var(--gold)}
 .row{border-bottom-color:#26262F}.row b{color:#FF2A4D}.play{border-color:#FF2A4D;color:#fff}
 .bhero{font-family:inherit;font-weight:900}
 </style>
+
+<style>
+/* KhizarOmer-inspired clean premium editorial redesign (own content) */
+:root{--gold:#8a6d3b;--gold2:#b08d57;--bg:#faf7f1;--card:#ffffff;--line:#e7dfd2;--txt:#1c1a16;--mut:#6f6a5f;--red:#274e3d}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.announce{background:#1e3a2f;color:#f3ead8;text-align:center;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;font-weight:700}
+.topbar{background:rgba(250,247,241,.96);border-bottom:1px solid var(--line)}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:700}
+.logo b{color:#274e3d}
+.nav a:hover{color:#1c1a16}
+.btn{background:#274e3d;box-shadow:none;border-radius:999px}
+.btn.wa{background:#1faa55}
+.btn.ghost{color:#1c1a16;border-color:#cbbfa5;background:transparent}
+.hero{padding:64px 18px 26px}
+.kicker{color:#8a6d3b;border-color:#d8c9a8;background:#f3ead8}
+.hero h1,h2.sec,.cta h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:0}
+.redtxt{background:none;color:#274e3d}
+.eyebrow{color:#8a6d3b}
+.stats{background:var(--line);border-color:var(--line);border-radius:14px}
+.stat{background:#fff}
+.wcard,.card,.faq details{background:#fff;border-color:var(--line);border-radius:14px;box-shadow:0 2px 14px rgba(60,50,30,.05)}
+.card:hover{border-color:#b08d57}
+.price{color:#274e3d!important}
+.faq summary:after{color:#274e3d}
+.cta{background:#1e3a2f;border:0;color:#f7f1e3;border-radius:18px}
+.cta p{color:#d8d0bd}.cta .redtxt{color:#e8cf9a}.cta .btn{background:#f3ead8;color:#1e3a2f}.cta .btn.wa{background:#1faa55;color:#fff}
+footer{border-top:1px solid var(--line);color:var(--mut)}
+footer h4{color:#1c1a16}footer a:hover{color:#274e3d}
+footer .brand{color:#1c1a16;font-family:Georgia,serif}
+.mobilebar{background:rgba(250,247,241,.97);border-top:1px solid var(--line)}
+.sheet{background:#fff;border-color:var(--line);color:var(--txt)}
+label{color:#8a6d3b}
+input,textarea,select{background:#fff;border-color:#ddd2bd;color:#1c1a16}
+input:focus,textarea:focus{outline-color:#274e3d}
+.prev{background:#f3ead8;border-bottom:1px solid var(--line)}
+.browser{background:#fff;border-color:#e7dfd2}.bbar{background:#faf7f1;border-bottom-color:#e7dfd2}
+.url{background:#f3ead8}.bline{background:#e7dfd2}
+.bbtn{background:#274e3d;color:#fff}
+.tile{border-color:#e7dfd2;background:#faf7f1}.tile small{color:#274e3d}
+.row{border-bottom-color:#e7dfd2}.row b{color:#274e3d}.play{border-color:#274e3d;color:#274e3d;background:#fff}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 14px;text-align:center;font-weight:800}
+.cat span{display:block;font-size:34px;margin-bottom:8px}
+.cat small{display:block;color:var(--mut);font-weight:600;margin-top:4px}
+.story{max-width:760px;margin:0 auto;text-align:center;color:var(--mut);font-size:16px}
+.story b{color:#1c1a16}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.trust b{display:block;margin-bottom:4px}.trust span{color:var(--mut);font-size:13.5px}
+</style>
 </head>
 <body>
 <div id="site">
+  <div class="announce">Premium Website &nbsp;·&nbsp; WhatsApp Par Order &nbsp;·&nbsp; Pakistan Bhar Mein Service</div>
   <div class="topbar"><div class="topin">
     <a class="logo" href="#home">Ali <b>Web Designer</b></a>
     <nav class="nav">
@@ -156,6 +207,12 @@ input:focus,textarea:focus{outline:1px solid var(--gold)}
       <div class="stat"><b class="redtxt">100%</b><span>Mobile Friendly</span></div>
       <div class="stat"><b class="redtxt">WhatsApp</b><span>Par Order</span></div>
     </div>
+  <div class="trust wrap" style="padding:0">
+      <div><b>📱 Mobile Friendly</b><span>Har phone par perfect khulegi</span></div>
+      <div><b>💬 WhatsApp Order</b><span>Customer seedha aap tak</span></div>
+      <div><b>💰 Kam Price</b><span>Chhoti website se shuruaat</span></div>
+      <div><b>⚡ Tez Delivery</b><span>Kaam jaldi, baat saaf</span></div>
+    </div>
   </header>
 
   <section class="blk wrap">
@@ -170,14 +227,33 @@ input:focus,textarea:focus{outline:1px solid var(--gold)}
     </div>
   </section>
 
-  <main class="blk wrap" id="services">
-    <div class="eyebrow">Services &amp; Packages</div>
+  <section class="blk wrap">
+    <div class="eyebrow">Apne Kaam Ke Hisab Se Chuno</div>
+    <h2 class="sec">Kis Qisam Ki Website Chahiye?</h2>
+    <p class="sub">Dukaan, khana, parhai ya apna business — har kaam ke liye alag design.</p>
+    <div class="cats">
+      <a class="cat" href="#services"><span>🛍️</span>Online Shop<small>Products aur order</small></a>
+      <a class="cat" href="#services"><span>🍽️</span>Restaurant<small>Menu aur booking</small></a>
+      <a class="cat" href="#services"><span>🎓</span>School<small>Admission aur courses</small></a>
+      <a class="cat" href="#services"><span>🏢</span>Business<small>Company ki pehchan</small></a>
+      <a class="cat" href="#services"><span>🔐</span>Server Wali<small>Admin login ke saath</small></a>
+    </div>
+  </section>
+
+<main class="blk wrap" id="services">
+    <div class="eyebrow">Nayi Designs · Services &amp; Packages</div>
     <h2 class="sec" id="typesHeading"></h2>
     <p class="sub">Jo website pasand aaye, us ke neeche wala <b style="color:#fff">Order Place Karo</b> button dabao 👇</p>
     <div class="grid" id="grid"></div>
   </main>
 
-  <section class="blk wrap" id="faq">
+  <section class="blk wrap">
+    <div class="eyebrow">Hamari Kahani</div>
+    <h2 class="sec">Chhota Kaam, <span class="redtxt">Bara Bharosa</span></h2>
+    <p class="story">Hum ne ye kaam is liye shuru kiya ke <b>har dukaan aur har chhote business</b> ki apni website ho — mehngi nahi, saaf suthri aur customer laane wali. Jo design hum khud pasand na karein, wo customer ko nahi dete. <b>Kaam theek karo, customer khud aayega.</b></p>
+  </section>
+
+<section class="blk wrap" id="faq">
     <div class="eyebrow">Aam Sawal</div>
     <h2 class="sec">Sawal Jawab<br><span class="redtxt">Sab Saaf Saaf</span></h2>
     <p class="sub">Order karne se pehle ye parh lo, phir bhi sawal ho to WhatsApp par pooch lo.</p>
@@ -418,11 +494,11 @@ function showAdmin(data){
       <input id="aHeroImg" value="${esc(s.heroImageUrl)}" placeholder="Picture ka link (khaali chhoro to koi picture nahi)">
       <input type="file" accept="image/*" onchange="uploadFile(this,'aHeroImg')">
     </section>
-    <section class="abox"><h3>🌐 Website Types &amp; Prices</h3>
-      <p class="mut">Har type ka naam, price, picture/video yahan se badlo. Phir upar Save Karo dabao.</p>
+    <section class="abox"><h3>🌐 Website Types / Items &amp; Prices</h3>
+      <p class="mut">Apni marzi ka item add karo, naam, price, picture/video badlo, ya delete karo. Phir upar Save Karo dabao, website par foran aa jayega.</p>
       <div id="typeList"></div>
       <div style="height:14px"></div>
-      <button class="btn ghost" onclick="addType()">➕ Nayi Website Type Lagao</button>
+      <button class="btn ghost" onclick="addType()">➕ Apni Marzi Ka Item Add Karo</button>
     </section>
     <div style="height:40px"></div>
   </div>`;

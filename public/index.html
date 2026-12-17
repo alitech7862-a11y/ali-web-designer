@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ali Web Designer — Premium Website Banwao</title>
+<title>alishop.pk — Premium Website Banwao</title>
 <meta name="description" content="Shop, restaurant, school ya business — premium golden website banwao. Order Place Karo, bas naam aur WhatsApp number likho.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -180,12 +180,51 @@ input:focus,textarea:focus{outline-color:#274e3d}
 .trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
 .trust b{display:block;margin-bottom:4px}.trust span{color:var(--mut);font-size:13.5px}
 </style>
+
+<style>
+/* alishop.pk — khizaromer jaisa exact structure: announcement, header, hero, trust, category, product cards color/size, new arrivals, range, story, offer, footer */
+.announce{background:#1e3a2f}
+.topin{max-width:1240px}.wrap{max-width:1240px}
+.logo{font-size:24px}
+.hero{text-align:left;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 18px 34px}
+.hero h1{margin:18px 0 14px;font-size:clamp(38px,5.4vw,64px)}
+.hero p{margin:0}
+.heroBtns{justify-content:flex-start}
+.heroVisual{background:linear-gradient(150deg,#274e3d,#1e3a2f 60%,#8a6d3b);border-radius:18px;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#f7f1e3;position:relative;overflow:hidden}
+.heroVisual:before{content:"alishop.pk";position:absolute;top:22px;left:28px;font-family:Georgia,serif;font-size:22px;letter-spacing:.04em}
+.heroVisual .big{font-family:Georgia,serif;font-size:clamp(30px,4vw,46px);line-height:1.12}
+.heroVisual small{color:#e8cf9a;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+.stats{grid-column:1/-1;margin-top:8px}
+.trust{grid-column:1/-1}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.heroVisual{min-height:260px}}
+.grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:26px 20px}
+.card{border:0;box-shadow:none;background:transparent;border-radius:0}
+.card:hover{transform:none}
+.card .prev{height:300px;border:1px solid var(--line);border-radius:14px}
+.card .body{padding:16px 2px 4px}
+.badge{position:absolute;top:12px;left:12px;z-index:3;background:#274e3d;color:#f3ead8;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card h3{font-family:Georgia,serif;font-size:21px;font-weight:600}
+.price{font-size:18px;margin:4px 0}
+.optlabel{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+.swatches{display:flex;gap:8px}
+.swatch{width:28px;height:28px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cbbfa5;cursor:pointer;padding:0}
+.swatch.sel{box-shadow:0 0 0 2px #274e3d}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.sizebtn{background:#fff;border:1px solid #cbbfa5;color:#1c1a16;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.sizebtn.sel{background:#274e3d;color:#f3ead8;border-color:#274e3d}
+.best{background:#1e3a2f;color:#f7f1e3;border-radius:18px;padding:44px 30px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.best h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,42px);font-weight:600;line-height:1.15}
+.best p{color:#d8d0bd}
+@media(max-width:820px){.best{grid-template-columns:1fr}}
+.offer{text-align:center;padding:54px 18px 10px}
+.offer h2{font-family:Georgia,serif;font-size:clamp(28px,4.5vw,44px);font-weight:600}
+</style>
 </head>
 <body>
 <div id="site">
   <div class="announce">Premium Website &nbsp;·&nbsp; WhatsApp Par Order &nbsp;·&nbsp; Pakistan Bhar Mein Service</div>
   <div class="topbar"><div class="topin">
-    <a class="logo" href="#home">Ali <b>Web Designer</b></a>
+    <a class="logo" href="#home">alishop<b>.pk</b></a>
     <nav class="nav">
       <a href="#home">Home</a><a href="#services">Services</a><a href="#services">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     </nav>
@@ -193,6 +232,7 @@ input:focus,textarea:focus{outline-color:#274e3d}
   </div></div>
 
   <header class="hero wrap" id="home">
+   <div>
     <div class="kicker" id="kicker"></div>
     <h1 id="heroTitle"></h1>
     <p id="heroSub"></p>
@@ -201,6 +241,8 @@ input:focus,textarea:focus{outline-color:#274e3d}
       <a class="btn ghost waBtn" href="#services" target="_blank" rel="noopener">💬 WhatsApp Par Aao</a>
     </div>
     <img id="heroImg" alt="" style="display:none">
+   </div>
+   <div class="heroVisual"><small>Premium Website</small><div class="big">Dukaan Ho Ya Business,<br>Website Sab Ke Liye.</div><p style="color:#d8d0bd;margin-top:10px">Mobile friendly design, WhatsApp order, kam price mein shuruaat.</p></div>
     <div class="stats">
       <div class="stat"><b class="redtxt">10+</b><span>Website Types</span></div>
       <div class="stat"><b class="redtxt">Rs. 3,999</b><span>Se Shuru</span></div>
@@ -240,10 +282,24 @@ input:focus,textarea:focus{outline-color:#274e3d}
     </div>
   </section>
 
+<section class="blk wrap">
+    <div class="eyebrow">Abhi Aaye Hain</div>
+    <h2 class="sec">New Arrivals</h2>
+    <p class="sub">Sab se nayi designs, pehle ye dekho.</p>
+    <div class="grid" id="newGrid"></div>
+  </section>
+
+  <section class="blk wrap"><div class="best">
+    <div><div class="eyebrow" style="text-align:left;color:#e8cf9a">Hamari Sab Se Achi Website</div>
+    <h2>Online Shop Wali Website</h2></div>
+    <div><p>Products, price aur WhatsApp order — sab ek jagah. Customer dekhe, pasand kare aur seedha order kar de. Yehi website sab se zyada customer laati hai.</p>
+    <div class="heroBtns"><a class="btn" href="#services" style="background:#f3ead8;color:#1e3a2f">Shop Karo →</a></div></div>
+  </div></section>
+
 <main class="blk wrap" id="services">
     <div class="eyebrow">Nayi Designs · Services &amp; Packages</div>
     <h2 class="sec" id="typesHeading"></h2>
-    <p class="sub">Jo website pasand aaye, us ke neeche wala <b style="color:#fff">Order Place Karo</b> button dabao 👇</p>
+    <p class="sub">Jo website pasand aaye, us ke neeche wala <b>Order Place Karo</b> button dabao 👇</p>
     <div class="grid" id="grid"></div>
   </main>
 
@@ -251,6 +307,12 @@ input:focus,textarea:focus{outline-color:#274e3d}
     <div class="eyebrow">Hamari Kahani</div>
     <h2 class="sec">Chhota Kaam, <span class="redtxt">Bara Bharosa</span></h2>
     <p class="story">Hum ne ye kaam is liye shuru kiya ke <b>har dukaan aur har chhote business</b> ki apni website ho — mehngi nahi, saaf suthri aur customer laane wali. Jo design hum khud pasand na karein, wo customer ko nahi dete. <b>Kaam theek karo, customer khud aayega.</b></p>
+  </section>
+
+<section class="offer wrap">
+    <div class="eyebrow">Pehle Order Par Khaas Offer</div>
+    <h2>Nayi Designs Har Kuch Hafton Mein Aati Hain</h2>
+    <p class="sub" style="margin-top:10px">Order karne se pehle WhatsApp par pooch lo, pehle order par khaas riayat milegi.</p>
   </section>
 
 <section class="blk wrap" id="faq">
@@ -277,7 +339,7 @@ input:focus,textarea:focus{outline-color:#274e3d}
 
   <footer><div class="wrap">
     <div class="fgrid">
-      <div><h4>Ali Web Designer</h4><p id="footerText"></p></div>
+      <div><h4>alishop.pk</h4><p id="footerText"></p></div>
       <div><h4>Quick Links</h4><ul>
         <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li>
         <li><a href="#services">Packages</a></li><li><a href="#faq">FAQ</a></li></ul></div>
@@ -289,7 +351,7 @@ input:focus,textarea:focus{outline-color:#274e3d}
         <li><a href="#services">Order Place Karo</a></li></ul></div>
     </div>
     <div class="fbottom">
-      <div class="brand" id="brand" title="">Ali Web Designer</div>
+      <div class="brand" id="brand" title="">alishop.pk</div>
     </div>
   </div></footer>
   <div class="mobilebar">
@@ -331,7 +393,12 @@ input:focus,textarea:focus{outline-color:#274e3d}
 <div id="admin" style="display:none"></div>
 
 <script>
-let SITE=null, selectedType=null;
+let SITE=null, selectedType=null, selectedIdx=0;
+const COLORS=[["Kaala Sunehra","linear-gradient(135deg,#111 50%,#c9a86a 50%)"],["Safed Laal","linear-gradient(135deg,#fff 50%,#e11d48 50%)"],["Hara Cream","linear-gradient(135deg,#274e3d 50%,#f3ead8 50%)"],["Neela Safed","linear-gradient(135deg,#1d4ed8 50%,#fff 50%)"]];
+const SIZES=["Chhoti","Darmiyani","Badi"];
+const CHOICE={};
+function pickColor(el,i,name){CHOICE[i]={...(CHOICE[i]||{}),color:name};el.parentElement.querySelectorAll(".swatch").forEach(b=>b.classList.remove("sel"));el.classList.add("sel")}
+function pickSize(el,i,name){CHOICE[i]={...(CHOICE[i]||{}),size:name};el.parentElement.querySelectorAll(".sizebtn").forEach(b=>b.classList.remove("sel"));el.classList.add("sel")}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function waIntl(n){let d=String(n||"").replace(/\D/g,"");if(d.startsWith("0"))d="92"+d.slice(1);return d}
@@ -373,24 +440,31 @@ function preview(t){
 async function loadSite(){
   SITE=await (await fetch("/api/site")).json();
   const s=SITE.settings;
-  document.title=s.studioName+" — Premium Website Banwao";
+  document.title="alishop.pk — Premium Website Banwao";
   $("kicker").textContent=s.heroKicker;
   $("heroTitle").innerHTML=esc(s.heroTitle).replace(/(Premium Website|Golden|Website)/,"<span class='redtxt'>$1</span>");
   document.querySelectorAll(".waBtn").forEach(a=>{if(s.whatsappNumber)a.href="https://wa.me/"+waIntl(s.whatsappNumber)+"?text="+encodeURIComponent("Assalam-o-Alaikum! Mujhe website banwani hai.")});
   $("heroSub").textContent=s.heroSubtitle;
   $("typesHeading").textContent=s.typesHeading;
-  $("brand").textContent=s.studioName;
+  $("brand").textContent="alishop.pk";
   $("footerText").textContent=s.footerText;
   if(s.heroImageUrl){$("heroImg").src=s.heroImageUrl;$("heroImg").style.display="block"}
-  $("grid").innerHTML=SITE.types.map((t,i)=>`<article class="card">${preview(t)}
+  const cardHtml=(t,i)=>`<article class="card"><div style="position:relative">${i<4?'<span class="badge">New</span>':""}${preview(t)}</div>
     <div class="body"><h3>${esc(t.name)}</h3><div class="price gold">${esc(t.priceText)}</div>
     <div class="inc">${esc(t.includes)}</div>
-    <button class="btn block" onclick="openOrder(${i})">Order Place Karo</button></div></article>`).join("");
+    <div class="optlabel">Color Chuno</div>
+    <div class="swatches">${COLORS.map((c,ci)=>`<button class="swatch ${ci===0?"sel":""}" title="${c[0]}" style="background:${c[1]}" onclick="pickColor(this,${i},'${c[0]}')"></button>`).join("")}</div>
+    <div class="optlabel">Size Chuno</div>
+    <div class="sizes">${SIZES.map((z,zi)=>`<button class="sizebtn ${zi===0?"sel":""}" onclick="pickSize(this,${i},'${z}')">${z}</button>`).join("")}</div>
+    <button class="btn block" onclick="openOrder(${i})">Order Place Karo</button></div></article>`;
+  $("grid").innerHTML=SITE.types.map(cardHtml).join("");
+  $("newGrid").innerHTML=SITE.types.slice(0,4).map(cardHtml).join("");
 }
 function openOrder(i){
-  selectedType=SITE.types[i];
+  selectedType=SITE.types[i];selectedIdx=i;
   $("orderTitle").textContent=selectedType.name;
-  $("orderPrice").textContent=selectedType.priceText+" — bas naam aur number likho, hum khud rabta karenge.";
+  const ch=CHOICE[i]||{};
+  $("orderPrice").textContent=selectedType.priceText+" · Color: "+(ch.color||COLORS[0][0])+" · Size: "+(ch.size||SIZES[0])+" — bas naam aur number likho.";
   $("orderMsg").textContent="";$("waBox").style.display="none";
   $("orderModal").classList.add("open");
   setTimeout(()=>$("oName").focus(),150);
@@ -402,12 +476,12 @@ async function placeOrder(){
   $("orderBtn").disabled=true;msg.className="msg";msg.textContent="Order bhej rahe hain…";
   try{
     const r=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({name,whatsapp:wa,typeName:selectedType.name,details:det})});
+      body:JSON.stringify({name,whatsapp:wa,typeName:selectedType.name,details:("Color: "+((CHOICE[selectedIdx]||{}).color||COLORS[0][0])+" | Size: "+((CHOICE[selectedIdx]||{}).size||SIZES[0])+(det?" | "+det:""))})});
     const d=await r.json();
     if(!r.ok)throw new Error(d.error||"Masla ho gaya");
     msg.className="msg ok";
     msg.textContent=`✅ Order mil gaya! Order ID: ${d.order.code}. Hum jald WhatsApp par rabta karenge.`;
-    const text=`Assalam-o-Alaikum! Maine ${SITE.settings.studioName} par website order kiya hai.\n\nOrder ID: ${d.order.code}\nNaam: ${name}\nWebsite: ${selectedType.name} (${selectedType.priceText})\nMera WhatsApp: ${wa}${det?"\nDetails: "+det:""}`;
+    const text=`Assalam-o-Alaikum! Maine alishop.pk par website order kiya hai.\n\nOrder ID: ${d.order.code}\nNaam: ${name}\nWebsite: ${selectedType.name} (${selectedType.priceText})\nMera WhatsApp: ${wa}${det?"\nDetails: "+det:""}`;
     $("waLink").href=`https://wa.me/${waIntl(SITE.settings.whatsappNumber)}?text=${encodeURIComponent(text)}`;
     $("waBox").style.display="block";
   }catch(e){msg.className="msg err";msg.textContent=e.message}
@@ -484,7 +558,7 @@ function showAdmin(data){
       <p class="mut">Yahan se WhatsApp number aur website ki likhai badlo.</p>
       <label>Tumhara WhatsApp Number (orders yahan aayenge)</label>
       <input id="aWa" value="${esc(s.whatsappNumber)}" placeholder="Maslan: 03xx-xxxxxxx">
-      <div class="two"><div><label>Website Ka Naam</label><input id="aName" value="${esc(s.studioName)}"></div>
+      <div class="two"><div><label>Website Ka Naam</label><input id="aName" value="alishop.pk"></div>
       <div><label>Upar Wali Chhoti Line</label><input id="aKicker" value="${esc(s.heroKicker)}"></div></div>
       <label>Bari Heading</label><input id="aTitle" value="${esc(s.heroTitle)}">
       <label>Heading Ke Neeche Wali Line</label><textarea id="aSub" rows="2">${esc(s.heroSubtitle)}</textarea>
